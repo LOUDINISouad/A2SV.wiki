@@ -8,16 +8,16 @@ Welcome to the A2SV wiki!
 - A palindrome is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar. 
 
 ### Steps to shuffle an array : 
-- Initialize an Empty List:
-- Create an empty list named shuffled_array to store the shuffled elements.
-Iterate Over the Range of n:
-- Use a for loop to iterate over the range of n. This is because you have pairs of elements, and n represents the half-length of the array.
-Append xi and yi to the Shuffled Array:
-- For each iteration, append nums[i] (xi) and nums[i + n] (yi) to the shuffled_array.
-In the example, nums[i] corresponds to the x elements, and nums[i + n] corresponds to the y elements.
-Return the Shuffled Array:
-- After the loop completes, the shuffled_array will contain all the shuffled elements.
-Return the shuffled_array as the final result.
+1.  Initialize an Empty List:
+2.  Create an empty list named shuffled_array to store the shuffled elements.
+ . Iterate Over the Range of n:
+3.  Use a for loop to iterate over the range of n. This is because you have pairs of elements, and n represents the half-length of the array.
+ . Append xi and yi to the Shuffled Array:
+4.  For each iteration, append nums[i] (xi) and nums[i + n] (yi) to the shuffled_array.
+ . In the example, nums[i] corresponds to the x elements, and nums[i + n] corresponds to the y elements.
+5. Return the Shuffled Array:
+6. After the loop completes, the shuffled_array will contain all the shuffled elements.
+ . Return the shuffled_array as the final result.
 
 ### Steps to find Palindrome Number : 
  step-by-step breakdown of the logic
