@@ -9,16 +9,20 @@ Welcome to the A2SV wiki!
 
 ### Steps to shuffle an array : 
 - Initialize an Empty List:
-
 - Create an empty list named shuffled_array to store the shuffled elements.
 Iterate Over the Range of n:
-
 - Use a for loop to iterate over the range of n. This is because you have pairs of elements, and n represents the half-length of the array.
 Append xi and yi to the Shuffled Array:
-
 - For each iteration, append nums[i] (xi) and nums[i + n] (yi) to the shuffled_array.
 In the example, nums[i] corresponds to the x elements, and nums[i + n] corresponds to the y elements.
 Return the Shuffled Array:
-
 - After the loop completes, the shuffled_array will contain all the shuffled elements.
 Return the shuffled_array as the final result.
+
+### Steps to find Palindrome Number : 
+ step-by-step breakdown of the logic
+1. Check if the given number x is negative. If it is, return False because negative numbers cannot be palindromes.
+2. Convert the number to a string to make it iterable.
+3. Reverse the string using slicing [::-1].
+4. Convert the reversed string back to an integer.
+5. Compare the original number with the reversed number. If they are the same, return True; otherwise, return False.
