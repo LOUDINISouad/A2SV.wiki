@@ -5,6 +5,8 @@ Welcome to the A2SV wiki!
 - A list is a data structure in Python that is a mutable, or changeable, ordered sequence of elements. Each element or value that is inside of a list is called an item. Just as strings are defined as characters between quotes, lists are defined by having values between square brackets [ ] .
 - The round function in Python is a built-in function that rounds a number to the nearest even number.
 
+- A palindrome is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar. 
+
 ### Steps to shuffle an array : 
 - Initialize an Empty List:
 
