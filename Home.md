@@ -6,6 +6,7 @@ Welcome to the A2SV wiki!
 - The round function in Python is a built-in function that rounds a number to the nearest even number.
 
 - A palindrome is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar. 
+- A prime number is a number that can only be divided by itself and 1 without remainders.
 
 ### Steps to shuffle an array : 
 1.  Initialize an Empty List:
