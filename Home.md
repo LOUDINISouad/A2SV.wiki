@@ -7,6 +7,7 @@ Welcome to the A2SV wiki!
 
 - A palindrome is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar. 
 - A prime number is a number that can only be divided by itself and 1 without remainders.
+- In Python, strings are sequences of characters, and you can access individual characters in a string using indexing. The line s = s[1:] is a way of updating the string s by removing the first character from it.
 
 ### Steps to shuffle an array : 
 1.  Initialize an Empty List:
